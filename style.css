@@ -356,7 +356,18 @@ footer {
 .navbar a {
     padding-left: 40px;
     padding-right: 40px;
-    margin-left: -20px;
+    margin-left: -25px;
+
+
+}
+
+.des-app {
+    font-size: 15px;
+
+}
+
+.daftar-fitur {
+    margin-top: 50px;
 }
 
 }
